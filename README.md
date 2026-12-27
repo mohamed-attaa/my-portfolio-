@@ -32,7 +32,7 @@ If the site moves to another domain, update the absolute `og:image`, `og:url` an
 
 - CodiCal is the React project. COREXION, HUBWAY, CHOAMX, Numeriqan, Albushra and NEUMATIC are HTML/CSS/JavaScript builds; the page says so.
 - TopProz and Cyraphim are apps worked on as part of a team, not solo builds.
-- Engineer Assistance, Platformm, ORCA and Website Travel are personal projects and demos, not client work; they sit in the separate "More projects" group and the page copy says so.
+- Engineer Assistance, Platformm, Coffee Shop and Website Travel are personal projects and demos, not client work; they sit in the separate "More projects" group and the page copy says so.
 - Codical: React developer, Mar-Sep 2026, remote.
 - Final year of a BIS degree, in progress (not graduated).
 - Location: Cairo, Egypt, working remotely.
