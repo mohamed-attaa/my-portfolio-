@@ -19,7 +19,7 @@ python3 -m http.server 8000
 - `assets/js/main.js` - nav, scroll reveal, the floating WhatsApp button
 - `assets/img/work/*.webp` - screenshots of the sites in Selected work and More projects
 - `assets/img/apps/*.webp` - Google Play screenshots for the mobile apps
-- `assets/cv/mohamed-atta-cv.pdf` - the CV the Download CV button serves
+- `assets/cv/CV Mohamed Atta.pdf` - the CV the Download CV button serves
 - `assets/img/photo.jpg`, `assets/img/og-image.jpg` - portrait and social preview
 
 ## Deploy
